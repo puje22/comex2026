@@ -1,4 +1,5 @@
 trade_id,trade_time,date,company,company_en,company_raw,commodity,commodity_mn,grade,grade_mn,currency,start_price,final_price,change,change_pct,status
+3098,2026-12-07 11:00,2026-12-07,Монголросцветмет ТӨҮГ,Mongolrostsvetmet (ex-Erdenes Critical Minerals),Монголросцветмет ТӨҮГ /Эрдэнэс критикал минералс ТӨҮГ/,Iron ore,Төмөр,Iron ore Fe 52%,Fe-52% Төмрийн хүдэр,USD,65.0,68.0,3.0,4.62,sold
 3097,2026-12-07 10:00,2026-12-07,Хангад Эксплорэйшн ХХК,Khangad Exploration,Хангад Эксплорэйшн ХХК,Coal,Нүүрс,Washed semi-soft coking coal,Баяжуулсан сул коксжих нүүрс,CNY,950.0,950.0,0.0,0.0,sold
 3096,2026-12-04 11:00,2026-12-04,Монголросцветмет ТӨҮГ,Mongolrostsvetmet (ex-Erdenes Critical Minerals),Монголросцветмет ТӨҮГ /Эрдэнэс критикал минералс ТӨҮГ/,Fluorspar,Жонш,Fluorspar concentrate CaF2 95%,CaF2-95% Хайлуур жоншны баяжмал,USD,320.0,320.0,0.0,0.0,sold
 3095,2026-12-04 10:00,2026-12-04,Энержи Ресурс ХХК,Energy Resources,Энержи Ресурс ХХК,Coal,Нүүрс,Washed coking coal,Баяжуулсан коксжих нүүрс,CNY,1150.0,1170.0,20.0,1.74,sold
