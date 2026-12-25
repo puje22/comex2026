@@ -1,4 +1,5 @@
 trade_id,trade_time,date,company,company_en,company_raw,commodity,commodity_mn,grade,grade_mn,currency,start_price,final_price,change,change_pct,status
+3124,2026-12-25 10:00,2026-12-25,Энержи Ресурс ХХК,Energy Resources,Энержи Ресурс ХХК,Coal,Нүүрс,Washed coking coal,Баяжуулсан коксжих нүүрс,CNY,1150.0,1220.0,70.0,6.09,sold
 3123,2026-12-24 14:00,2026-12-24,Хангад Эксплорэйшн ХХК,Khangad Exploration,Хангад Эксплорэйшн ХХК,Coal,Нүүрс,Washed medium-ash semi-hard coking coal,"Баяжуулсан дунд зэрэг үнстэй, хагас хатуу коксжих нүүрс",CNY,500.0,585.0,85.0,17.0,sold
 3122,2026-12-23 11:00,2026-12-23,Андын Илч ХХК,Андын Илч ХХК,Андын Илч ХХК,Coal,Нүүрс,Чийг багатай хүрэн нүүрс,Чийг багатай хүрэн нүүрс,CNY,180.0,180.0,0.0,0.0,sold
 3121,2026-12-23 10:00,2026-12-23,Энержи Ресурс ХХК,Energy Resources,Энержи Ресурс ХХК,Coal,Нүүрс,Washed coking coal,Баяжуулсан коксжих нүүрс,CNY,1150.0,1220.0,70.0,6.09,sold
